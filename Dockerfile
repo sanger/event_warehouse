@@ -1,4 +1,4 @@
-FROM ruby:3.4.4
+FROM ruby:4.1.0
 
 RUN gem install bundler
 
